@@ -1,2 +1,0 @@
-Welcome to file writer
-Stored in another folder
